@@ -14,20 +14,73 @@
 <body class="w3-content">
 
     
-    <div class="w3-bar w3-black w3-padding"> 
+    <div class="w3-bar w3-blue w3-padding"> 
         <div class="w3-bar-item w3-mobile"><b>CineNova</b></div>
         <a class="w3-bar-item w3-button w3-mobile">Programma</a>
         <a class="w3-bar-item w3-button w3-mobile">Praktisch</a>
-        <a class="w3-bar-item w3-button w3-mobile w3-white w3-right">Lichte modus</a>
-        <a class="w3-bar-item w3-button w3-mobile w3-right">Donkere modus</a>
+        <button class="w3-bar-item w3-button w3-mobile w3-white w3-right" id="licht">Lichte modus</button>
+        <button class="w3-bar-item w3-button w3-mobile w3-black w3-right w3-text-white" id="donker">Donkere modus</button>
     </div>
 
+    <div class="w3-row-padding w3-padding w3-margin">
+        <div class="w3-half">
+            <img src="poster_hoofdfilm.jpg" class="w3-image">
+        </div>
+        <div class="w3-half">
+            <div class="w3-container w3-border w3-border-blue">
+                <h1 class="w3-xlarge w3-text-blue">Openingsfilm: Horzizon 2099</h1>
+                <p class="w3-paragraph">Een meeslepende sci-fi thriller over een groep wetenschappers die een signaal uit een paralelle wereld opvangen.</p>
+                <p class="w3-paragraph"><b>Regie: </b> Elena Vance | <b>Duur: </b> 138 min.</p>
+                <p class="w3-paragraph w3-italic w3-text-gray">Tip: Dubbelklik op een filmtitel hieronder om hem als favoriet te markeren!</p>
+            </div>
+    </div>
+    <div class="w3-container w3-padding w3-margin-top">
+        <p class="w3-paragraph w3-text-blue w3-xxlarge" >Festivalprogramma</p>
+    </div>
+    <div class="w3-row-padding w3-padding w3-margin">
+        <div class="w3-third w3-card w3-padding">
+            <img src="film1.jpg" class="w3-image">
+            <div class="w3-container w3-center">
+                <h3 class="w3-paragraph filmtitel">De Laatste Trein</h3>
+                <p class="w3-paragraph">Een spannend drama dat zich volledig afspeelt tijdens een nachtelijke treinrit door de Alpen.</p>
+                <button class="w3-button w3-blue" id="reserveer1">Reserveer ticket</button>
+                <p class="w3-paragraph w3-hide w3-red" id="geres1">Gereserveerd!</p>
+            </div> 
+        </div>
+        <div class="w3-third w3-card w3-padding">
+            <img src="film2.jpg" class="w3-image">
+            <div class="w3-container w3-center">
+                <h3 class="w3-paragraph filmtitel">Schaduw van de Stad</h3>
+                <p class="w3-paragraph">Documentaire over verborgen architectuur en straatcultuur in Europese grootsteden.</p>
+                <button class="w3-button w3-blue" id="reserveer2">Reserveer ticket</button>
+                <p class="w3-paragraph w3-hide w3-red" id="geres2">Gereserveerd!</p>
+            </div> 
+        </div>   
+        <div class="w3-third w3-card w3-padding">
+            <img src="film3.jpg" class="w3-image">
+            <div class="w3-container w3-center">
+                <h3 class="w3-paragraph filmtitel">Echo's in het Water</h3>
+                <p class="w3-paragraph">Poëtische familiefilm over twee broers die een geheimzinnig scheepswrak ontdekken.</p>
+                <button class="w3-button w3-blue" id="reserveer3">Reserveer ticket</button>
+                <p class="w3-paragraph w3-hide w3-red" id="geres3">Gereserveerd!</p>
+            </div> 
+        </div>        
+    </div>
+   <div class="w3-row-padding w3-padding w3-margin">
+        <div class="w3-quarter w3-blue w3-padding">
+            <p class="w3-paragraph w3-xlarge">Openingsuren</p>
+            <p class="w3-paragraph">Maandag - Vrijdag: 10:00 - 22:00</p>
+            <p class="w3-paragraph">Zaterdag - Zondag: 12:00 - 20:00</p>
+        </div>
+        <div class="w3-rest w3-border w3-border-blue w3-padding">
+            <p class="w3-paragraph w3-xlarge w3-text-blue">Locatie & Ticketvoorwaarden</p>
+            <p class="w3-paragraph">Alle vertoningen vinden plaats in Cultuurcentrum De Brug.</p>
+            <br>
+            <p class="w3-paragraph">Studenten op vertoon van hun leerlingkaart krijgen 50% korting aan de kassa.</p>
+        </div>
+   </div>
 
-   
-
-    <footer class="w3-bottom w3-bar w3-pink">
-        <p class="w3-bar-item w3-center">© 2023 by Robbe Clevers</p>
-    </footer>
+    
 
     <script src="script.js"></script>
 
